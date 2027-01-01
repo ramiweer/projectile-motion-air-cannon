@@ -51,8 +51,7 @@ This project features an air cannon system designed to launch projectiles toward
 
 ## 📸 Project Gallery
 
-![Air Cannon Front View](images/air-cannon-front.jpg)
+![Air Cannon Front View](photo_2027-01-02_00-47-17.jpg)
 
-![Air Cannon Side View](images/air-cannon-side.jpg)
+![Air Cannon Side View](photo_2027-01-02_00-47-57.jpg)
 
-![Game Setup](images/game-setup.jpg)
