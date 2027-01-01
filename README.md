@@ -47,3 +47,12 @@ This project features an air cannon system designed to launch projectiles toward
 **Category:** University Engineering Project
 
 **Focus:** Embedded Systems, Electronics & Mechanical Design
+
+
+## 📸 Project Gallery
+
+![Air Cannon Front View](images/air-cannon-front.jpg)
+
+![Air Cannon Side View](images/air-cannon-side.jpg)
+
+![Game Setup](images/game-setup.jpg)
